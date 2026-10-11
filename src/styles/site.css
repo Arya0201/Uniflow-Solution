@@ -1,4 +1,4 @@
-﻿:root {
+:root {
     --yellow: #8cc63f;
     --yellow-light: #a8df62;
     --yellow-dark: #64952a;
@@ -4571,7 +4571,7 @@ a.footer__contact-item:hover {
 }
 
 .services--home-preview .reel-card:nth-child(n + 4) {
-    display: none
+    display: flex
 }
 
 .reels-section__more {
@@ -4588,6 +4588,58 @@ a.footer__contact-item:hover {
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap: 20px
+}
+
+.services__intro {
+    max-width: 680px;
+    margin: 0 0 28px;
+}
+
+.services__intro-label {
+    margin: 0 0 10px;
+    color: var(--yellow);
+    font-family: var(--font-accent);
+    font-size: .72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.services__intro h2 {
+    margin: 0 0 10px;
+    color: var(--white);
+    font-family: var(--font-accent);
+    font-size: clamp(1.5rem, 2.2vw, 2rem);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.services__intro-copy {
+    margin: 0;
+    color: var(--gray-text);
+    font-size: .95rem;
+    line-height: 1.7;
+}
+
+.services__closing {
+    max-width: 680px;
+    margin: 48px auto 0;
+    text-align: center;
+}
+
+.services__closing h3 {
+    margin: 0 0 10px;
+    color: var(--white);
+    font-family: var(--font-accent);
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.services__closing p {
+    margin: 0;
+    color: var(--gray-text);
+    font-size: .95rem;
+    line-height: 1.7;
 }
 
 .service-card {
@@ -6930,5 +6982,312 @@ a.contact__info-value:hover {
 
     .terms-card__title {
         font-size: 1.35rem
+    }
+}
+
+/* =========================================================
+   MARQUEE BLOCK  —  Services ticker + Client logos
+   ========================================================= */
+
+/* Outer wrapper */
+.marquee-block {
+    width: 100%;
+    background: var(--black);
+    overflow: hidden;
+    border-top: 1px solid var(--gray-border);
+    border-bottom: 1px solid var(--gray-border);
+}
+
+/* ── Row 1: Services Ticker ── */
+.marquee-ticker {
+    background: var(--black);
+    border-bottom: 1px solid var(--gray-border);
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Fade edges */
+.marquee-ticker::before,
+.marquee-ticker::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 80px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.marquee-ticker::before {
+    left: 0;
+    background: linear-gradient(to right, var(--black), transparent);
+}
+
+.marquee-ticker::after {
+    right: 0;
+    background: linear-gradient(to left, var(--black), transparent);
+}
+
+.marquee-ticker__track {
+    display: flex;
+    width: max-content;
+    animation: ticker-scroll 30s linear infinite;
+}
+
+.marquee-ticker__track:hover {
+    animation-play-state: paused;
+}
+
+.marquee-ticker__group {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.marquee-ticker__item {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    font-family: var(--font-accent);
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--white);
+    white-space: nowrap;
+    transition: color .25s ease;
+}
+
+.marquee-ticker__item:hover {
+    color: var(--yellow);
+}
+
+.marquee-ticker__star {
+    color: var(--yellow);
+    font-size: .75rem;
+    flex-shrink: 0;
+    animation: star-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes star-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%       { opacity: .5; transform: scale(1.35); }
+}
+
+@keyframes ticker-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-33.333%); }
+}
+
+/* ── Row 2: Client Logos Marquee ── */
+.marquee-logos {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    padding: 20px 0;
+    overflow: hidden;
+    position: relative;
+    background: var(--black);
+}
+
+/* Fade edges */
+.marquee-logos::before,
+.marquee-logos::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 120px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.marquee-logos::before {
+    left: 0;
+    background: linear-gradient(to right, var(--black) 40%, transparent);
+}
+
+.marquee-logos::after {
+    right: 0;
+    background: linear-gradient(to left, var(--black) 40%, transparent);
+}
+
+.marquee-logos__label {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 28px 0 32px;
+    z-index: 3;
+    position: relative;
+}
+
+.marquee-logos__label-line {
+    width: 2px;
+    height: 44px;
+    background: linear-gradient(to bottom, transparent, var(--yellow), transparent);
+    flex-shrink: 0;
+}
+
+.marquee-logos__label p {
+    font-family: var(--font-accent);
+    font-size: .65rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--gray-text);
+    line-height: 1.6;
+    white-space: nowrap;
+}
+
+.marquee-logos__label p strong {
+    color: var(--white);
+    font-weight: 700;
+}
+
+.marquee-logos__track-wrap {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.marquee-logos__track {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: max-content;
+    animation: logos-scroll 28s linear infinite;
+}
+
+.marquee-logos__track:hover {
+    animation-play-state: paused;
+}
+
+.marquee-logos__logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    opacity: .55;
+    filter: grayscale(1) brightness(1.6);
+    transition: opacity .3s ease, filter .3s ease, transform .3s ease;
+    cursor: pointer;
+}
+
+.marquee-logos__logo:hover {
+    opacity: 1;
+    filter: grayscale(0) brightness(1);
+    transform: scale(1.08);
+}
+
+.marquee-logos__logo img {
+    max-height: 36px;
+    width: auto;
+    max-width: 110px;
+    object-fit: contain;
+    display: block;
+}
+
+.marquee-logos__showcase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 0 10px 0 6px;
+    flex-shrink: 0;
+    z-index: 3;
+    position: relative;
+}
+
+.marquee-logos__showcase-card {
+    width: 180px;
+    height: 88px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.marquee-logos__showcase-card img {
+    width: 82%;
+    height: 82%;
+    object-fit: contain;
+    display: block;
+    filter: brightness(1.04) contrast(1.02);
+    background: transparent;
+}
+
+@media (max-width: 1100px) {
+    .marquee-logos {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .marquee-logos__showcase {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 0 20px 8px;
+    }
+
+    .marquee-logos__showcase-card {
+        width: 150px;
+        height: 72px;
+    }
+}
+
+@media (max-width: 768px) {
+    .marquee-logos__showcase-card {
+        width: 120px;
+        height: 58px;
+    }
+}
+
+@keyframes logos-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .marquee-ticker__item {
+        font-size: .72rem;
+        padding: 14px 16px;
+        letter-spacing: .12em;
+    }
+
+    .marquee-logos__label {
+        display: none;
+    }
+
+    .marquee-logos::before {
+        width: 40px;
+    }
+
+    .marquee-logos::after {
+        width: 40px;
+    }
+
+    .marquee-logos__logo img {
+        max-height: 28px;
+        max-width: 80px;
+    }
+
+    .marquee-logos__track {
+        gap: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .marquee-ticker__item {
+        font-size: .65rem;
+        padding: 12px 12px;
     }
 }

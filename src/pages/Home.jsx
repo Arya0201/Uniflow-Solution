@@ -1,6 +1,15 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import BrandLogo from '../components/BrandLogo.jsx'
+import { sliderRow1, sliderRow2 } from '../data/clientLogos.js'
+import video01 from '../assets/01.mp4'
+import video02 from '../assets/02.mp4'
+import video03 from '../assets/03.mp4'
+import video04 from '../assets/04.mp4'
+import video05 from '../assets/05.mp4'
+import video06 from '../assets/06.mp4'
+
+const demoReelVideos = [video01, video02, video03, video04, video05, video06]
 
 export default function Home() {
   useEffect(() => {
@@ -125,6 +134,51 @@ export default function Home() {
         </div>
       </div>
     </section>
+    {/* ── Services Ticker + Client Logos Strip ── */}
+    <div className="marquee-block" aria-label="Services and clients">
+      {/* Row 1 — Services ticker */}
+      <div className="marquee-ticker" aria-hidden="true">
+        <div className="marquee-ticker__track">
+          {[...Array(3)].map((_, gi) => (
+            <span className="marquee-ticker__group" key={gi}>
+              {['BRANDING & LOGO','SOCIAL MEDIA','WEBSITE DESIGN','PACKAGING & LABEL','REELS & MORE','PHOTOGRAPHY','CONTENT CREATION'].map((item) => (
+                <span className="marquee-ticker__item" key={item}>
+                  <span className="marquee-ticker__star" aria-hidden="true">✦</span>
+                  {item}
+                </span>
+              ))}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* Row 2 — Client logos */}
+      <div className="marquee-logos">
+        <div className="marquee-logos__label">
+          <span className="marquee-logos__label-line" />
+          <p>TRUSTED BY FOUNDERS<br /><strong>ACROSS INDIA &amp; BEYOND</strong></p>
+        </div>
+        <div className="marquee-logos__track-wrap">
+          <div className="marquee-logos__track">
+            {[...sliderRow1, ...sliderRow1].map((src, i) => (
+              <div className="marquee-logos__logo" key={i}>
+                <img src={src} alt="" loading="lazy" draggable="false" />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="marquee-logos__showcase" aria-label="Featured client brands">
+          {sliderRow1.slice(0, 4).map((src, index) => (
+            <div className="marquee-logos__showcase-card" key={index}>
+              <img src={src} alt="" loading="lazy" draggable="false" />
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+    {/* ── End Strip ── */}
+
     <section className="approach" id="approach" aria-labelledby="approach-title">
       <div className="approach__inner">
         <div className="approach__heading">
@@ -191,20 +245,10 @@ export default function Home() {
             </p>
           </div>
           <div className="reels-grid">
+           
             <div className="reel-card ">
               <div className="reel-card__media">
-                <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                </video>
-              </div>
-              <div className="reel-card__footer-views">
-                <span className="reel-card__tagline">
-                  {"Studio sample clip"}
-                </span>
-              </div>
-            </div>
-            <div className="reel-card ">
-              <div className="reel-card__media">
-                <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                <video src="/assets/demo/01.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                 </video>
               </div>
               <div className="reel-card__footer-views">
@@ -215,7 +259,7 @@ export default function Home() {
             </div>
             <div className="reel-card ">
               <div className="reel-card__media">
-                <video src="/assets/demo/reel-sintel.mp4" poster="/assets/demo/studio-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                <video src="/assets/demo/02.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                 </video>
               </div>
               <div className="reel-card__footer-views">
@@ -226,7 +270,7 @@ export default function Home() {
             </div>
             <div className="reel-card ">
               <div className="reel-card__media">
-                <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                <video src="/assets/demo/03.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                 </video>
               </div>
               <div className="reel-card__footer-views">
@@ -237,7 +281,7 @@ export default function Home() {
             </div>
             <div className="reel-card ">
               <div className="reel-card__media">
-                <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                <video src="/assets/demo/04.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                 </video>
               </div>
               <div className="reel-card__footer-views">
@@ -248,7 +292,7 @@ export default function Home() {
             </div>
             <div className="reel-card ">
               <div className="reel-card__media">
-                <video src="/assets/demo/reel-sintel.mp4" poster="/assets/demo/studio-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                <video src="/assets/demo/05.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                 </video>
               </div>
               <div className="reel-card__footer-views">
@@ -259,7 +303,7 @@ export default function Home() {
             </div>
             <div className="reel-card ">
               <div className="reel-card__media">
-                <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                <video src="/assets/demo/06.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                 </video>
               </div>
               <div className="reel-card__footer-views">
@@ -268,87 +312,16 @@ export default function Home() {
                 </span>
               </div>
             </div>
-            <div className="reel-card ">
-              <div className="reel-card__media">
-                <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                </video>
-              </div>
-              <div className="reel-card__footer-views">
-                <span className="reel-card__tagline">
-                  {"Demo footage • Placeholder reel"}
-                </span>
-              </div>
-            </div>
-            <div className="reel-card ">
-              <div className="reel-card__media">
-                <video src="/assets/demo/reel-sintel.mp4" poster="/assets/demo/studio-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                </video>
-              </div>
-              <div className="reel-card__footer-views">
-                <span className="reel-card__tagline">
-                  {"Demo footage • Placeholder reel"}
-                </span>
-              </div>
-            </div>
-            <div className="reel-card ">
-              <div className="reel-card__media">
-                <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                </video>
-              </div>
-              <div className="reel-card__footer-views">
-                <span className="reel-card__tagline">
-                  {"Demo footage • Placeholder reel"}
-                </span>
-              </div>
-            </div>
-            <div className="reel-card ">
-              <div className="reel-card__media">
-                <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                </video>
-              </div>
-              <div className="reel-card__footer-views">
-                <span className="reel-card__tagline">
-                  {"Demo footage • Placeholder reel"}
-                </span>
-              </div>
-            </div>
-            <div className="reel-card ">
-              <div className="reel-card__media">
-                <video src="/assets/demo/reel-sintel.mp4" poster="/assets/demo/studio-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                </video>
-              </div>
-              <div className="reel-card__footer-views">
-                <span className="reel-card__tagline">
-                  {"Demo footage • Placeholder reel"}
-                </span>
-              </div>
-            </div>
-            <div className="reel-card ">
-              <div className="reel-card__media">
-                <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                </video>
-              </div>
-              <div className="reel-card__footer-views">
-                <span className="reel-card__tagline">
-                  {"Demo footage • Placeholder reel"}
-                </span>
-              </div>
-            </div>
-            <div className="reel-card ">
-              <div className="reel-card__media">
-                <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                </video>
-              </div>
-              <div className="reel-card__footer-views">
-                <span className="reel-card__tagline">
-                  {"Demo footage • Placeholder reel"}
-                </span>
-              </div>
-            </div>
+           
           </div>
           <Link className="btn-outline reels-section__more" to="/services">
             View all reels
           </Link>
+        </div>
+        <div className="services__intro" aria-labelledby="home-services-intro-title">
+          <p className="services__intro-label">How we help</p>
+          <h2 id="home-services-intro-title">Everything your brand needs to move forward.</h2>
+          <p className="services__intro-copy">Choose the support you need today, with a team that keeps every part of your growth working together.</p>
         </div>
         <div className="services__grid">
           <article className="service-card service-card--visible" id="service-page-management" style={{"animationDelay":"0s","transform":"perspective(800px) rotateX(0deg) rotateY(0deg) translateY(0px)"}}>
@@ -490,6 +463,10 @@ export default function Home() {
             </div>
           </article>
         </div>
+        <div className="services__closing" aria-labelledby="home-services-closing-title">
+          <h3 id="home-services-closing-title">One connected strategy, built around your goals.</h3>
+          <p>Bring content, creators, campaigns, and planning together to move your brand forward.</p>
+        </div>
       </div>
     </section>
     <div className="section-divider" style={{"margin":"0px auto","maxWidth":"1280px"}}>
@@ -531,15 +508,15 @@ export default function Home() {
               <p>
                 {"Founded by "}
                 <strong>
-                  {"Gaurav Savaliya"}
+                  {"Vaidik Patel"}
                 </strong>
                 {" & "}
                 <strong>
-                  {"Akash Padsala"}
+                  {"Maitik Patel"}
                 </strong>
                 {" in "}
                 <strong>
-                  {"2021"}
+                  {"2026"}
                 </strong>
                 {", Uniflow Digital brings creative thinking and practical digital strategy together for growing brands."}
               </p>
@@ -554,7 +531,7 @@ export default function Home() {
                   </path>
                 </svg>
               </Link>
-              <Link to="/testimonials" className="btn-outline" id="about-portfolio-btn">
+              <Link to="/services" className="btn-outline" id="about-portfolio-btn">
                 {"Explore Our Approach"}
               </Link>
             </div>
@@ -572,7 +549,7 @@ export default function Home() {
               <BrandLogo className="about__logo" />
               <div className="about__badge-text">
                 <span>
-                  {"Est. 2021"}
+                  {"Est. 2026"}
                 </span>
               </div>
             </div>

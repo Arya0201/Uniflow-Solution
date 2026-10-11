@@ -42,15 +42,15 @@ export default function About() {
                 <p>
                   {"Founded by "}
                   <strong>
-                    {"Gaurav Savaliya"}
+                    {"Vaidik Patel"}
                   </strong>
                   {" & "}
                   <strong>
-                    {"Akash Padsala"}
+                    {"Maitik Patel"}
                   </strong>
                   {" in "}
                   <strong>
-                    {"2021"}
+                    {"2026"}
                   </strong>
                   {", Uniflow Digital brings creative thinking and practical digital strategy together for growing brands."}
                 </p>
@@ -65,7 +65,7 @@ export default function About() {
                     </path>
                   </svg>
                 </Link>
-                <Link to="/testimonials" className="btn-outline" id="about-portfolio-btn">
+                <Link to="/services" className="btn-outline" id="about-portfolio-btn">
                   {"Explore Our Approach"}
                 </Link>
               </div>
@@ -83,7 +83,7 @@ export default function About() {
                 <BrandLogo className="about__logo" />
                 <div className="about__badge-text">
                   <span>
-                    {"Est. 2021"}
+                    {"Est. 2026"}
                   </span>
                 </div>
               </div>
@@ -102,11 +102,11 @@ export default function About() {
             <div className="about__team-grid-leadership">
               <div className="about__team-card about__team-card--large">
                 <div className="about__team-img-wrap">
-                  <img alt="Gaurav Savaliya" className="about__team-img" loading="lazy" src="/assets/Artboard%2027-iDa7V_0l.jpg" />
+                  <img alt="Vaidik Patel" className="about__team-img" loading="lazy" src="/assets/Artboard%2027-iDa7V_0l.jpg" />
                 </div>
                 <div className="about__team-pill">
                   <div className="about__team-pill-name">
-                    {"Gaurav"}
+                    {"Vaidik"}
                   </div>
                   <div className="about__team-pill-role">
                     {"Founder & CEO"}
@@ -115,11 +115,11 @@ export default function About() {
               </div>
               <div className="about__team-card about__team-card--large">
                 <div className="about__team-img-wrap">
-                  <img alt="Akash Padsala" className="about__team-img" loading="lazy" src="/assets/Artboard%2026-BvQoK2EL.jpg" />
+                  <img alt="Maitik Patel" className="about__team-img" loading="lazy" src="/assets/Artboard%2026-BvQoK2EL.jpg" />
                 </div>
                 <div className="about__team-pill">
                   <div className="about__team-pill-name">
-                    {"Akash"}
+                    {"Maitik"}
                   </div>
                   <div className="about__team-pill-role">
                     {"Co-Founder & Director"}

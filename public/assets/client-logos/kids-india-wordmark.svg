@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-label="Kids India logo">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="700" fill="#d7d7d7"/>
+  <g filter="url(#shadow)">
+    <path d="M180 150 L280 150 L280 420 L180 420 Z" fill="#ffffff" opacity="0.8"/>
+    <path d="M260 150 L340 150 L340 420 L260 420 Z" fill="#000000" opacity="0.9"/>
+    <path d="M340 150 Q500 60 650 150 L650 420 Q500 530 340 420 Z" fill="#ffffff" opacity="0.9"/>
+    <path d="M655 150 H820 Q910 150 955 180 L980 270 Q950 320 920 331 L820 420 H655 Z" fill="#ffffff" opacity="0.9"/>
+    <path d="M980 150 H1220 Q1360 150 1440 220 L1490 275 Q1498 315 1468 350 L1395 420 H980 Z" fill="#000000" opacity="0.92"/>
+    <path d="M1080 418 L1450 418 L1450 510 L1080 510 Z" fill="#fff" opacity="0.9"/>
+    <text x="257" y="440" font-family="Arial, Helvetica, sans-serif" font-size="350" font-weight="900" fill="#000000" letter-spacing="-20">Kids</text>
+    <text x="725" y="440" font-family="Arial, Helvetica, sans-serif" font-size="350" font-weight="900" fill="#000000" letter-spacing="-20">India</text>
+  </g>
+</svg>
