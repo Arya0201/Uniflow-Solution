@@ -9,7 +9,7 @@ import Services from './pages/Services.jsx'
 
 function App() {
   return (
-    <Routes>
+    <Routes> 
       <Route element={<SiteLayout />}>
         <Route index element={<Home />} />
         <Route path="services" element={<Services />} />
