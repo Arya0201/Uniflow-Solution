@@ -1,0 +1,15 @@
+@import './styles/site.css';
+
+.navbar__brand {
+  display: inline-grid;
+  position: relative;
+  place-items: center;
+  min-width: 132px;
+  min-height: 40px;
+}
+
+.navbar__brand-image {
+  display: block;
+  width: auto;
+  object-fit: contain;
+}
