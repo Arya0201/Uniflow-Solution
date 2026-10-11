@@ -6,7 +6,6 @@ const pageLinks = [
   { label: 'Home', path: '/' },
   { label: 'Services', path: '/services' },
   { label: 'About', path: '/about' },
-  { label: 'Our Partners', path: '/testimonials' },
   { label: 'Pricing', path: '/pricing' },
 ]
 

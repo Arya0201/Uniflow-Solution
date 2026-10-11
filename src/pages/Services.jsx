@@ -35,7 +35,7 @@ export default function Services() {
             <div className="reels-grid">
               <div className="reel-card ">
                 <div className="reel-card__media">
-                  <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                  <video src="/assets/demo/01.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                   </video>
                 </div>
                 <div className="reel-card__footer-views">
@@ -46,7 +46,7 @@ export default function Services() {
               </div>
               <div className="reel-card ">
                 <div className="reel-card__media">
-                  <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                  <video src="/assets/demo/02.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                   </video>
                 </div>
                 <div className="reel-card__footer-views">
@@ -57,7 +57,7 @@ export default function Services() {
               </div>
               <div className="reel-card ">
                 <div className="reel-card__media">
-                  <video src="/assets/demo/reel-sintel.mp4" poster="/assets/demo/studio-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                  <video src="/assets/demo/03.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                   </video>
                 </div>
                 <div className="reel-card__footer-views">
@@ -68,7 +68,7 @@ export default function Services() {
               </div>
               <div className="reel-card ">
                 <div className="reel-card__media">
-                  <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                  <video src="/assets/demo/04.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                   </video>
                 </div>
                 <div className="reel-card__footer-views">
@@ -79,7 +79,7 @@ export default function Services() {
               </div>
               <div className="reel-card ">
                 <div className="reel-card__media">
-                  <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                  <video src="/assets/demo/05.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                   </video>
                 </div>
                 <div className="reel-card__footer-views">
@@ -90,7 +90,7 @@ export default function Services() {
               </div>
               <div className="reel-card ">
                 <div className="reel-card__media">
-                  <video src="/assets/demo/reel-sintel.mp4" poster="/assets/demo/studio-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                  <video src="/assets/demo/06.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                   </video>
                 </div>
                 <div className="reel-card__footer-views">
@@ -101,7 +101,7 @@ export default function Services() {
               </div>
               <div className="reel-card ">
                 <div className="reel-card__media">
-                  <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                  <video src="/assets/demo/07.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                   </video>
                 </div>
                 <div className="reel-card__footer-views">
@@ -112,7 +112,7 @@ export default function Services() {
               </div>
               <div className="reel-card ">
                 <div className="reel-card__media">
-                  <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
+                  <video src="/assets/demo/08.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
                   </video>
                 </div>
                 <div className="reel-card__footer-views">
@@ -121,73 +121,13 @@ export default function Services() {
                   </span>
                 </div>
               </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/reel-sintel.mp4" poster="/assets/demo/studio-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/reel-sintel.mp4" poster="/assets/demo/studio-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/reel-flowers.mp4" poster="/assets/demo/office.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/reel-bunny.mp4" poster="/assets/demo/creative-team.jpg" className="reel-card__video-player" controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="none">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
+              
             </div>
+          </div>
+          <div className="services__intro" aria-labelledby="services-intro-title">
+            <p className="services__intro-label">How we help</p>
+            <h2 id="services-intro-title">Everything your brand needs to move forward.</h2>
+            <p className="services__intro-copy">Choose the support you need today, with a team that keeps every part of your growth working together.</p>
           </div>
           <div className="services__grid">
             <article className="service-card service-card--visible" id="service-page-management" style={{"animationDelay":"0s"}}>
@@ -328,6 +268,10 @@ export default function Services() {
                 </span>
               </div>
             </article>
+          </div>
+          <div className="services__closing" aria-labelledby="services-closing-title">
+            <h3 id="services-closing-title">One connected strategy, built around your goals.</h3>
+            <p>Bring content, creators, campaigns, and planning together to move your brand forward.</p>
           </div>
         </div>
       </section>
