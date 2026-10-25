@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import BrandLogo from '../components/BrandLogo.jsx'
-import { sliderRow1, sliderRow2 } from '../data/clientLogos.js'
+import ContactForm from '../components/ContactForm.jsx'
 import video01 from '../assets/01.mp4'
 import video02 from '../assets/02.mp4'
 import video03 from '../assets/03.mp4'
@@ -152,30 +152,6 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Row 2 — Client logos */}
-      <div className="marquee-logos">
-        <div className="marquee-logos__label">
-          <span className="marquee-logos__label-line" />
-          <p>TRUSTED BY FOUNDERS<br /><strong>ACROSS INDIA &amp; BEYOND</strong></p>
-        </div>
-        <div className="marquee-logos__track-wrap">
-          <div className="marquee-logos__track">
-            {[...sliderRow1, ...sliderRow1].map((src, i) => (
-              <div className="marquee-logos__logo" key={i}>
-                <img src={src} alt="" loading="lazy" draggable="false" />
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="marquee-logos__showcase" aria-label="Featured client brands">
-          {sliderRow1.slice(0, 4).map((src, index) => (
-            <div className="marquee-logos__showcase-card" key={index}>
-              <img src={src} alt="" loading="lazy" draggable="false" />
-            </div>
-          ))}
-        </div>
-      </div>
     </div>
     {/* ── End Strip ── */}
 
@@ -973,118 +949,7 @@ export default function Home() {
         </div>
         <div className="contact__grid">
           <div className="contact__form-wrap contact__form-wrap--visible">
-            <form className="contact__form" noValidate id="contact-form">
-              <div className="contact__row">
-                <div className="contact__field">
-                  <label htmlFor="contact-name">
-                    {"Full Name"}
-                  </label>
-                  <input id="contact-name" placeholder="Your name" required autoComplete="name" type="text" name="name" defaultValue="" />
-                </div>
-                <div className="contact__field">
-                  <label htmlFor="contact-email">
-                    {"Email Address"}
-                  </label>
-                  <input id="contact-email" placeholder="you@example.com" required autoComplete="email" type="email" name="email" defaultValue="" />
-                </div>
-              </div>
-              <div className="contact__row">
-                <div className="contact__field">
-                  <label htmlFor="contact-phone">
-                    {"Phone Number"}
-                  </label>
-                  <input id="contact-phone" placeholder="+91 XXXXX XXXXX" required autoComplete="tel" type="tel" name="phone" defaultValue="" />
-                </div>
-                <div className="contact__field">
-                  <label htmlFor="contact-service">
-                    {"Service Interested In"}
-                  </label>
-                  <select id="contact-service" name="service" required>
-                    <option value="">
-                      {"Select a service"}
-                    </option>
-                    <option value="page-management">
-                      {"Social Media Management"}
-                    </option>
-                    <option value="influencer">
-                      {"Creator Partnerships"}
-                    </option>
-                    <option value="meta-ads">
-                      {"Paid Social Campaigns"}
-                    </option>
-                    <option value="growth">
-                      {"Growth Planning"}
-                    </option>
-                  </select>
-                </div>
-              </div>
-              <div className="contact__row">
-                <div className="contact__field">
-                  <label htmlFor="contact-city">
-                    {"City"}
-                  </label>
-                  <select id="contact-city" name="city" required>
-                    <option value="">
-                      {"Select a city"}
-                    </option>
-                    <option value="Ahmedabad">
-                      {"Ahmedabad"}
-                    </option>
-                    <option value="Surat">
-                      {"Surat"}
-                    </option>
-                    <option value="Vadodara">
-                      {"Vadodara"}
-                    </option>
-                    <option value="Rajkot">
-                      {"Rajkot"}
-                    </option>
-                    <option value="Gandhinagar">
-                      {"Gandhinagar"}
-                    </option>
-                    <option value="Bhavnagar">
-                      {"Bhavnagar"}
-                    </option>
-                    <option value="Jamnagar">
-                      {"Jamnagar"}
-                    </option>
-                    <option value="Other">
-                      {"Other"}
-                    </option>
-                  </select>
-                </div>
-                <div className="contact__field">
-                  <label htmlFor="contact-business">
-                    {"Business Name"}
-                  </label>
-                  <input id="contact-business" placeholder="e.g. Uniflow Digital" required type="text" name="business" defaultValue="" />
-                </div>
-              </div>
-              <div className="contact__field">
-                <label htmlFor="contact-instagram">
-                  {"Business Instagram Page Link"}
-                </label>
-                <input id="contact-instagram" placeholder="https://instagram.com/yourbusiness" required type="url" name="instagram" defaultValue="" />
-              </div>
-              <div className="contact__field">
-                <label htmlFor="contact-message">
-                  {"Your Message"}
-                </label>
-                <textarea id="contact-message" name="message" placeholder="Tell us about your project..." rows="5" required>
-                </textarea>
-              </div>
-              <button type="submit" className="btn-primary contact__submit" id="contact-submit" disabled>
-                <span>
-                  {"Send Message"}
-                </span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <line x1="22" y1="2" x2="11" y2="13">
-                  </line>
-                  <polygon points="22 2 15 22 11 13 2 9 22 2">
-                  </polygon>
-                </svg>
-              </button>
-            </form>
+            <ContactForm />
           </div>
           <div className="contact__info contact__info--visible">
             <div className="contact__info-card">
@@ -1103,8 +968,8 @@ export default function Home() {
                     <span className="contact__info-label">
                       {"Phone"}
                     </span>
-                    <a href="tel:+917990248100" className="contact__info-value">
-                      {"+91 79902 48100"}
+                    <a href="tel:+919328807463" className="contact__info-value">
+                      {"+91 93288 07463"}
                     </a>
                   </div>
                 </div>
@@ -1121,8 +986,8 @@ export default function Home() {
                     <span className="contact__info-label">
                       {"Email"}
                     </span>
-                    <a href="mailto:bgmediafounder@gmail.com" className="contact__info-value">
-                      {"bgmediafounder@gmail.com"}
+                    <a href="mailto:uniflowofficial@gmail.com" className="contact__info-value">
+                      {"uniflowofficial@gmail.com"}
                     </a>
                   </div>
                 </div>
@@ -1139,8 +1004,8 @@ export default function Home() {
                     <span className="contact__info-label">
                       {"Location"}
                     </span>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Town+Plaza,+325+nr,+Raspan+Cross+Rd,+opp.+Sardar+Tv,+New+India+Colony,+Nikol,+Ahmedabad,+Gujarat+382350" className="contact__info-value" target="_blank" rel="noopener noreferrer">
-                      {"Town Plaza, 325 nr, Raspan Cross Rd, opp. Sardar Tv, New India Colony, Nikol, Ahmedabad, Gujarat 382350"}
+                    <a href="https://www.google.com/maps/search/?api=1&query=203%2C+second+floor%2C+Swagat+Rainforest+1%2C+Kudasan%2C+Gandhinagar%2C+Gujarat+382419" className="contact__info-value" target="_blank" rel="noopener noreferrer">
+                      {"203, second floor, Swagat Rainforest 1, Kudasan, Gandhinagar, Gujarat 382419"}
                     </a>
                   </div>
                 </div>
@@ -1150,7 +1015,7 @@ export default function Home() {
                   {"Follow Us"}
                 </p>
                 <div className="contact__socials-links">
-                  <a href="https://www.instagram.com/bg_media_531_/?hl=en" target="_blank" rel="noopener noreferrer" className="contact__social-btn" aria-label="Instagram" id="social-instagram">
+                  <a href="https://www.instagram.com/uniflow.in?exln=MXdsZTZ6ODhrb3c4dA==" target="_blank" rel="noopener noreferrer" className="contact__social-btn" aria-label="Instagram" id="social-instagram">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <rect width="20" height="20" x="2" y="2" rx="5" ry="5">
                       </rect>
@@ -1160,13 +1025,13 @@ export default function Home() {
                       </line>
                     </svg>
                   </a>
-                  <a href="https://www.facebook.com/profile.php?id=61571600923420" target="_blank" rel="noopener noreferrer" className="contact__social-btn" aria-label="Facebook" id="social-facebook">
+                  <button type="button" className="contact__social-btn" aria-label="Facebook link unavailable" disabled id="social-facebook">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z">
                       </path>
                     </svg>
-                  </a>
-                  <a href="https://www.linkedin.com/company/bgmediaa/" target="_blank" rel="noopener noreferrer" className="contact__social-btn" aria-label="LinkedIn" id="social-linkedin">
+                  </button>
+                  <button type="button" className="contact__social-btn" aria-label="LinkedIn link unavailable" disabled id="social-linkedin">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
                       </path>
@@ -1175,7 +1040,7 @@ export default function Home() {
                       <circle cx="4" cy="4" r="2">
                       </circle>
                     </svg>
-                  </a>
+                  </button>
                 </div>
               </div>
               <div className="contact__availability">

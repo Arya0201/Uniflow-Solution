@@ -89,346 +89,61 @@ export default function About() {
               </div>
             </div>
           </div>
-          <div className="about__team" style={{"marginTop":"120px"}}>
-            <div className="section-label" style={{"textAlign":"center"}}>
+
+          {/* ── Founders Section ── */}
+          <div className="about__team">
+            <div className="section-label" style={{"justifyContent":"center"}}>
               {"THE PEOPLE BEHIND THE WORK"}
             </div>
             <h2 className="section-title" style={{"textAlign":"center","marginBottom":"64px"}}>
               {"Meet the "}
               <span>
-                {"Meet the Uniflow Team"}
+                {"Uniflow Founders"}
               </span>
             </h2>
-            <div className="about__team-grid-leadership">
-              <div className="about__team-card about__team-card--large">
-                <div className="about__team-img-wrap">
-                  <img alt="Vaidik Patel" className="about__team-img" loading="lazy" src="/assets/Artboard%2027-iDa7V_0l.jpg" />
+            <div className="about__founders-grid">
+              {/* Vaidik — Founder */}
+              <div className="about__founder-card">
+                <div className="about__founder-img-wrap">
+                  <img
+                    alt="Vaidik Patel — Founder"
+                    className="about__founder-img"
+                    loading="lazy"
+                    src="/assets/vaidik.png"
+                  />
+                  <div className="about__founder-glow" aria-hidden="true" />
                 </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Vaidik"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Founder & CEO"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--large">
-                <div className="about__team-img-wrap">
-                  <img alt="Maitik Patel" className="about__team-img" loading="lazy" src="/assets/Artboard%2026-BvQoK2EL.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Maitik"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Co-Founder & Director"}
-                  </div>
+                <div className="about__founder-info">
+                  <h3 className="about__founder-name">Vaidik Patel</h3>
+                  <span className="about__founder-role">Founder</span>
+                  <p className="about__founder-bio">
+                    Visionary behind Uniflow Digital, driving creative strategy and brand growth for businesses across India.
+                  </p>
                 </div>
               </div>
-            </div>
-            <div className="about__team-grid-members">
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Umang goti" className="about__team-img" loading="lazy" src="/assets/Artboard%2018-fUSXgM-c.jpg" />
+
+              {/* Maitik — Co-Founder & CEO */}
+              <div className="about__founder-card">
+                <div className="about__founder-img-wrap">
+                  <img
+                    alt="Maitik Patel — Co-Founder & CEO"
+                    className="about__founder-img"
+                    loading="lazy"
+                    src="/assets/maitik.png"
+                  />
+                  <div className="about__founder-glow" aria-hidden="true" />
                 </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Umang"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"HOD"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Viral Prajapati" className="about__team-img" loading="lazy" src="/assets/Artboard%201-CcpDt0hn.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Viral"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Sales"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Ravi Pandiya" className="about__team-img" loading="lazy" src="/assets/Artboard%202-BjazrZm8.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Ravi"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Sales"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Jahnvi Parekh" className="about__team-img" loading="lazy" src="/assets/Artboard%203-4e4bsmKm.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Jahnvi"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Sales"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Kinjal Parmar" className="about__team-img" loading="lazy" src="/assets/Artboard%208-BZ-87mNA.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Kinjal"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Sales"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Poojaba vaghela" className="about__team-img" loading="lazy" src="/assets/Artboard%2025-CrH28RRr.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Poojaba"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Sales"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Urvashi Parmar" className="about__team-img" loading="lazy" src="/assets/Artboard%204-CZ3z8bDM.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Urvashi"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Content Creator"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Gopi Bhoi" className="about__team-img" loading="lazy" src="/assets/Artboard%206-CYEyzI3q.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Gopi"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Social Media Manager"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Vaishali Bhoi" className="about__team-img" loading="lazy" src="/assets/Artboard%207-XNw7QM08.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Vaishali"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Social Media Manager"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Pradip Jadav" className="about__team-img" loading="lazy" src="/assets/Artboard%2010-TU1H_5uo.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Pradip"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Client Relationship Manager"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Pratik Kanpuriya" className="about__team-img" loading="lazy" src="/assets/Artboard%2012-7gV6HZb_.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Pratik"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Meta Ads Expert"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Ruhani Singh" className="about__team-img" loading="lazy" src="/assets/Artboard%205-Ua8BbYWP.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Ruhani"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Editor"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Disha Mistry" className="about__team-img" loading="lazy" src="/assets/Artboard%209-BKtxCbEf.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Disha"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Editor"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Bharat Prajapati" className="about__team-img" loading="lazy" src="/assets/Artboard%2016-Be-Lmu5y.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Bharat"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Editor"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Anuj Patel" className="about__team-img" loading="lazy" src="/assets/Artboard%2017-ZdAdCpVx.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Anuj"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Editor"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Yagnesh Kakadiya" className="about__team-img" loading="lazy" src="/assets/Artboard%2020-CghJfI43.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Yagnesh"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Editor"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Parth Patel" className="about__team-img" loading="lazy" src="/assets/Artboard%2022-CqYFZtFy.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Parth"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Editor"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Dipen Makvana" className="about__team-img" loading="lazy" src="/assets/Artboard%2013-Bmow820v.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Dipen"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Shoot"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Divyank Patel" className="about__team-img" loading="lazy" src="/assets/Artboard%2014-BsS1I5Qf.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Divyank"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Shoot"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Anurag Valvi" className="about__team-img" loading="lazy" src="/assets/Artboard%2015-DrIQSrOD.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Anurag"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Shoot"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Prithvi Rathva" className="about__team-img" loading="lazy" src="/assets/Artboard%2019-B0FXqX-T.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Prithvi"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Shoot"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Parth Patel" className="about__team-img" loading="lazy" src="/assets/Artboard%2021-CnIISP-B.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Parth"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Shoot"}
-                  </div>
-                </div>
-              </div>
-              <div className="about__team-card about__team-card--small">
-                <div className="about__team-img-wrap">
-                  <img alt="Ayush Darji" className="about__team-img" loading="lazy" src="/assets/Artboard%2023-BmWHxqON.jpg" />
-                </div>
-                <div className="about__team-pill">
-                  <div className="about__team-pill-name">
-                    {"Ayush"}
-                  </div>
-                  <div className="about__team-pill-role">
-                    {"Video Shoot"}
-                  </div>
+                <div className="about__founder-info">
+                  <h3 className="about__founder-name">Maitik Patel</h3>
+                  <span className="about__founder-role">Co-Founder &amp; CEO</span>
+                  <p className="about__founder-bio">
+                    Leading day-to-day operations and client partnerships, turning digital strategy into measurable results.
+                  </p>
                 </div>
               </div>
             </div>
           </div>
+
         </div>
       </section>
     </div>
