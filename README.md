@@ -2,6 +2,10 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
+## Contact form
+
+The contact form submits through Web3Forms. Set `VITE_WEB3FORMS_ACCESS_KEY` in `.env` for local development and in the deployment environment for production. See `.env.example` for the variable name.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
