@@ -141,7 +141,7 @@ export default function Home() {
         <div className="marquee-ticker__track">
           {[...Array(3)].map((_, gi) => (
             <span className="marquee-ticker__group" key={gi}>
-              {['BRANDING & LOGO','SOCIAL MEDIA','WEBSITE DESIGN','PACKAGING & LABEL','REELS & MORE','PHOTOGRAPHY','CONTENT CREATION'].map((item) => (
+              {['BRANDING & LOGO','SOCIAL MEDIA','WEBSITE DESIGN','CONTENT CREATION','REELS & MORE',].map((item) => (
                 <span className="marquee-ticker__item" key={item}>
                   <span className="marquee-ticker__star" aria-hidden="true">✦</span>
                   {item}

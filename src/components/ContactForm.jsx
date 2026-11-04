@@ -1,6 +1,10 @@
 import { useState, useRef } from 'react'
+import emailjs from '@emailjs/browser'
 
-const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY
+const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID
+const EMAILJS_ADMIN_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_ADMIN_TEMPLATE_ID
+const EMAILJS_AUTOREPLY_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_AUTOREPLY_TEMPLATE_ID
+const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
 
 const INITIAL_FIELDS = {
   name: '',
@@ -103,8 +107,8 @@ export default function ContactForm() {
       return
     }
 
-    if (!ACCESS_KEY) {
-      console.error('Web3Forms access key is missing. Set VITE_WEB3FORMS_ACCESS_KEY in the environment.')
+    if (!EMAILJS_SERVICE_ID || !EMAILJS_ADMIN_TEMPLATE_ID || !EMAILJS_AUTOREPLY_TEMPLATE_ID || !EMAILJS_PUBLIC_KEY) {
+      console.error('EmailJS is not configured. Set the service ID, both template IDs, and public key environment variables.')
       setSubmitError('The contact form is not configured. Please contact us directly.')
       setStatus('error')
       return
@@ -114,46 +118,29 @@ export default function ContactForm() {
     setStatus('loading')
 
     try {
-      const payload = {
-        access_key: ACCESS_KEY,
-        subject: `New Inquiry — ${fields.name} (${fields.service})`,
-        from_name: 'Uniflow Digital Website',
-        // Form data
-        Name:         fields.name,
-        Email:        fields.email,
-        Phone:        fields.phone,
-        Service:      fields.service,
-        City:         fields.city,
-        Business:     fields.business,
-        Instagram:    fields.instagram || 'Not provided',
-        Message:      fields.message,
+      const templateParams = {
+        name: fields.name,
+        email: fields.email,
+        phone: fields.phone,
+        service: fields.service,
+        city: fields.city,
+        business: fields.business,
+        instagram: fields.instagram || 'Not provided',
+        message: fields.message,
       }
 
-      const res = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(payload),
-      })
+      await Promise.all([
+        emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_ADMIN_TEMPLATE_ID, templateParams, EMAILJS_PUBLIC_KEY),
+        emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_AUTOREPLY_TEMPLATE_ID, templateParams, EMAILJS_PUBLIC_KEY),
+      ])
 
-      const data = await res.json()
-
-      if (res.ok && data.success) {
-        setStatus('success')
-        setFields(INITIAL_FIELDS)
-        setTouched({})
-        setErrors({})
-      } else {
-        console.error('Web3Forms error:', data)
-        setSubmitError(
-          typeof data.message === 'string'
-            ? data.message
-            : `The message could not be sent (HTTP ${res.status}). Please try again or contact us directly.`,
-        )
-        setStatus('error')
-      }
+      setStatus('success')
+      setFields(INITIAL_FIELDS)
+      setTouched({})
+      setErrors({})
     } catch (err) {
-      console.error('Network error:', err)
-      setSubmitError('Could not reach the form service. Check your internet connection and try again.')
+      console.error('EmailJS error:', err)
+      setSubmitError('Could not send your message. Please try again or contact us directly.')
       setStatus('error')
     }
   }

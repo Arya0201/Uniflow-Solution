@@ -4,7 +4,9 @@ This template provides a minimal setup to get React working in Vite with HMR and
 
 ## Contact form
 
-The contact form submits through Web3Forms. Set `VITE_WEB3FORMS_ACCESS_KEY` in `.env` for local development and in the deployment environment for production. See `.env.example` for the variable name.
+The contact form sends two emails through EmailJS: an inquiry with the submitted details to `uniflowofficial@gmail.com`, and an acknowledgement to the user's submitted email address. Set `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_ADMIN_TEMPLATE_ID`, `VITE_EMAILJS_AUTOREPLY_TEMPLATE_ID`, and `VITE_EMAILJS_PUBLIC_KEY` in `.env` and in the production environment.
+
+Create two EmailJS templates using the HTML in `emailjs-templates/admin-notification.html` and `emailjs-templates/user-auto-reply.html` as their content. For the admin template, set **To Email** to `uniflowofficial@gmail.com` and **Reply To** to `{{email}}`. For the auto-reply template, set **To Email** to `{{email}}`. Both templates use `name`, `email`, `phone`, `service`, `city`, `business`, `instagram`, and `message`. Put each template's ID in the matching environment variable.
 
 Currently, two official plugins are available:
 
