@@ -11,9 +11,11 @@ const pageLinks = [
 
 const serviceLinks = [
   'Social Media Management',
-  'Creator Partnerships',
-  'Paid Social Campaigns',
-  'Growth Planning',
+  'Website Design & Development',
+  'Custom Software Development',
+  'Graphic Design & Branding',
+  'Professional Video Editing',
+  'Meta Ads & Performance Marketing',
 ]
 
 export default function SiteFooter() {

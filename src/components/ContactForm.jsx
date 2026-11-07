@@ -196,9 +196,11 @@ export default function ContactForm() {
           <select {...commonProps('service')} required>
             <option value="">Select a service</option>
             <option value="Social Media Management">Social Media Management</option>
-            <option value="Creator Partnerships">Creator Partnerships</option>
-            <option value="Paid Social Campaigns">Paid Social Campaigns</option>
-            <option value="Growth Planning">Growth Planning</option>
+            <option value="Website Design & Development">Website Design & Development</option>
+            <option value="Custom Software Development">Custom Software Development</option>
+            <option value="Graphic Design & Branding">Graphic Design & Branding</option>
+            <option value="Professional Video Editing">Professional Video Editing</option>
+            <option value="Meta Ads & Performance Marketing">Meta Ads & Performance Marketing</option>
           </select>
         </Field>
       </div>
