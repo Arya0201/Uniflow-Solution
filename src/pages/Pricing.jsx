@@ -34,19 +34,6 @@ export default function Pricing() {
                     {"/month"}
                   </span>
                 </div>
-                <div className="pricing__card-toggle-container">
-                  <div className="pricing__toggle pricing__toggle--card" role="group" aria-label="Billing period">
-                    <button className="pricing__toggle-btn active">
-                      {"Monthly"}
-                    </button>
-                    <button className="pricing__toggle-btn ">
-                      {"Quarterly"}
-                    </button>
-                    <button className="pricing__toggle-btn ">
-                      {"Annual"}
-                    </button>
-                  </div>
-                </div>
               </div>
               <div className="pricing__highlights">
                 <div className="pricing__highlight">
@@ -154,19 +141,6 @@ export default function Pricing() {
                   <span className="pricing__period">
                     {"/month"}
                   </span>
-                </div>
-                <div className="pricing__card-toggle-container">
-                  <div className="pricing__toggle pricing__toggle--card" role="group" aria-label="Billing period">
-                    <button className="pricing__toggle-btn active">
-                      {"Monthly"}
-                    </button>
-                    <button className="pricing__toggle-btn ">
-                      {"Quarterly"}
-                    </button>
-                    <button className="pricing__toggle-btn ">
-                      {"Annual"}
-                    </button>
-                  </div>
                 </div>
               </div>
               <div className="pricing__highlights">
@@ -279,19 +253,6 @@ export default function Pricing() {
                   <span className="pricing__period">
                     {"/month"}
                   </span>
-                </div>
-                <div className="pricing__card-toggle-container">
-                  <div className="pricing__toggle pricing__toggle--card" role="group" aria-label="Billing period">
-                    <button className="pricing__toggle-btn active">
-                      {"Monthly"}
-                    </button>
-                    <button className="pricing__toggle-btn ">
-                      {"Quarterly"}
-                    </button>
-                    <button className="pricing__toggle-btn ">
-                      {"Annual"}
-                    </button>
-                  </div>
                 </div>
               </div>
               <div className="pricing__highlights">
