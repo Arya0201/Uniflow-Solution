@@ -5395,6 +5395,8 @@ a.footer__contact-item:hover {
 }
 
 .service-card {
+    display: flex;
+    flex-direction: column;
     background: var(--gray-card);
     border: 1px solid var(--gray-border);
     border-radius: var(--radius-md);
@@ -5475,6 +5477,16 @@ a.footer__contact-item:hover {
     flex-wrap: wrap;
     gap: 6px;
     margin-bottom: 20px
+}
+
+.service-card__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    margin-top: auto;
+    position: relative;
+    z-index: 1
 }
 
 .service-card__tag {

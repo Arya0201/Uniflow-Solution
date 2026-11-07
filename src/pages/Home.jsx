@@ -443,6 +443,12 @@ export default function Home() {
                 {"Brand Growth"}
               </span>
             </div>
+            <Link to="/contact" className="btn-outline service-card__cta">
+              Contact us
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </Link>
           </article>
           <article className="service-card service-card--visible" id="service-influencer" style={{"animationDelay":"0.1s","transform":"perspective(800px) rotateX(0deg) rotateY(0deg) translateY(0px)"}}>
             <div className="service-card__glow" aria-hidden="true">
@@ -479,6 +485,12 @@ export default function Home() {
                 {"Collaborations"}
               </span>
             </div>
+            <Link to="/contact" className="btn-outline service-card__cta">
+              Contact us
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </Link>
           </article>
           <article className="service-card service-card--visible" id="service-meta-ads" style={{"animationDelay":"0.2s","transform":"perspective(800px) rotateX(0deg) rotateY(0deg) translateY(0px)"}}>
             <div className="service-card__glow" aria-hidden="true">
@@ -515,6 +527,12 @@ export default function Home() {
                 {"ROI"}
               </span>
             </div>
+            <Link to="/contact" className="btn-outline service-card__cta">
+              Contact us
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </Link>
           </article>
           <article className="service-card service-card--visible" id="service-growth" style={{"animationDelay":"0.3s","transform":"perspective(800px) rotateX(0deg) rotateY(0deg) translateY(0px)"}}>
             <div className="service-card__glow" aria-hidden="true">
@@ -547,6 +565,12 @@ export default function Home() {
                 {"Business Growth"}
               </span>
             </div>
+            <Link to="/contact" className="btn-outline service-card__cta">
+              Contact us
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </Link>
           </article>
         </div>
         <div className="services__closing" aria-labelledby="home-services-closing-title">
@@ -675,19 +699,6 @@ export default function Home() {
                   {"/month"}
                 </span>
               </div>
-              <div className="pricing__card-toggle-container">
-                <div className="pricing__toggle pricing__toggle--card" role="group" aria-label="Billing period">
-                  <button className="pricing__toggle-btn active">
-                    {"Monthly"}
-                  </button>
-                  <button className="pricing__toggle-btn ">
-                    {"Quarterly"}
-                  </button>
-                  <button className="pricing__toggle-btn ">
-                    {"Annual"}
-                  </button>
-                </div>
-              </div>
             </div>
             <div className="pricing__highlights">
               <div className="pricing__highlight">
@@ -795,19 +806,6 @@ export default function Home() {
                 <span className="pricing__period">
                   {"/month"}
                 </span>
-              </div>
-              <div className="pricing__card-toggle-container">
-                <div className="pricing__toggle pricing__toggle--card" role="group" aria-label="Billing period">
-                  <button className="pricing__toggle-btn active">
-                    {"Monthly"}
-                  </button>
-                  <button className="pricing__toggle-btn ">
-                    {"Quarterly"}
-                  </button>
-                  <button className="pricing__toggle-btn ">
-                    {"Annual"}
-                  </button>
-                </div>
               </div>
             </div>
             <div className="pricing__highlights">
@@ -920,19 +918,6 @@ export default function Home() {
                 <span className="pricing__period">
                   {"/month"}
                 </span>
-              </div>
-              <div className="pricing__card-toggle-container">
-                <div className="pricing__toggle pricing__toggle--card" role="group" aria-label="Billing period">
-                  <button className="pricing__toggle-btn active">
-                    {"Monthly"}
-                  </button>
-                  <button className="pricing__toggle-btn ">
-                    {"Quarterly"}
-                  </button>
-                  <button className="pricing__toggle-btn ">
-                    {"Annual"}
-                  </button>
-                </div>
               </div>
             </div>
             <div className="pricing__highlights">

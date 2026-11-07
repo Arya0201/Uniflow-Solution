@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import uniflowLogo from '../assets/logo.svg'
 
 export default function Services() {
@@ -170,6 +171,12 @@ export default function Services() {
                   {"Brand Growth"}
                 </span>
               </div>
+              <Link to="/contact" className="btn-outline service-card__cta">
+                Contact us
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </Link>
             </article>
             <article className="service-card service-card--visible" id="service-influencer" style={{"animationDelay":"0.1s","transform":"perspective(800px) rotateX(0deg) rotateY(0deg) translateY(0px)"}}>
               <div className="service-card__glow" aria-hidden="true">
@@ -206,6 +213,12 @@ export default function Services() {
                   {"Collaborations"}
                 </span>
               </div>
+              <Link to="/contact" className="btn-outline service-card__cta">
+                Contact us
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </Link>
             </article>
             <article className="service-card service-card--visible" id="service-meta-ads" style={{"animationDelay":"0.2s"}}>
               <div className="service-card__glow" aria-hidden="true">
@@ -242,6 +255,12 @@ export default function Services() {
                   {"ROI"}
                 </span>
               </div>
+              <Link to="/contact" className="btn-outline service-card__cta">
+                Contact us
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </Link>
             </article>
             <article className="service-card service-card--visible" id="service-growth" style={{"animationDelay":"0.3s"}}>
               <div className="service-card__glow" aria-hidden="true">
@@ -274,6 +293,12 @@ export default function Services() {
                   {"Business Growth"}
                 </span>
               </div>
+              <Link to="/contact" className="btn-outline service-card__cta">
+                Contact us
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </Link>
             </article>
           </div>
           <div className="services__closing" aria-labelledby="services-closing-title">
