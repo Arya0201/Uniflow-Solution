@@ -4683,6 +4683,154 @@ a.footer__contact-item:hover {
     background: var(--yellow)
 }
 
+
+/* ════════════════════════════════════════════
+   CLIENT LOGO SPOTLIGHT CAROUSEL
+   ════════════════════════════════════════════ */
+.cs-carousel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    margin-top: 68px
+}
+
+.cs-carousel__viewport {
+    width: 100%;
+    overflow: hidden;
+    padding: 28px 0
+}
+
+.cs-carousel__track {
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 50%;
+    gap: 20px;
+    width: max-content;
+    transition: transform .55s cubic-bezier(.35,0,.15,1);
+    will-change: transform
+}
+
+/* ── Individual card ── */
+.cs-card {
+    flex: 0 0 240px;
+    height: 155px;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    cursor: pointer;
+    transition:
+        transform .5s cubic-bezier(.35,0,.15,1),
+        filter .5s ease,
+        box-shadow .5s ease,
+        border-color .5s ease;
+    border: 2px solid transparent;
+    background: #fff
+}
+
+.cs-card img {
+    display: block;
+    width: 86%;
+    height: 80%;
+    object-fit: contain;
+    object-position: center
+}
+
+/* Center / active */
+.cs-card--d0 {
+    transform: scale(1.16);
+    filter: brightness(1);
+    border-color: var(--yellow);
+    box-shadow: 0 0 32px var(--yellow-glow), 0 18px 44px rgba(0,0,0,.35)
+}
+
+/* Adjacent cards */
+.cs-card--d1 {
+    transform: scaleX(.88);
+    filter: brightness(.55);
+    border-color: transparent;
+    box-shadow: none
+}
+
+/* Far cards */
+.cs-card--d2 {
+    transform: scaleX(.74);
+    filter: brightness(.35);
+    border-color: transparent;
+    box-shadow: none
+}
+
+/* ── Client name label ── */
+.cs-carousel__label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--white);
+    font-family: var(--font-accent);
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    animation: csLabelIn .35s ease both
+}
+
+@keyframes csLabelIn {
+    from { opacity: 0; transform: translateY(6px) }
+    to   { opacity: 1; transform: translateY(0) }
+}
+
+.cs-carousel__label-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--yellow);
+    box-shadow: 0 0 10px var(--yellow-glow);
+    flex-shrink: 0
+}
+
+/* ── Dot navigation ── */
+.cs-carousel__dots {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.cs-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: var(--gray-text);
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: background .3s ease, width .3s ease, box-shadow .3s ease
+}
+
+.cs-dot--active {
+    width: 28px;
+    background: var(--yellow);
+    box-shadow: 0 0 10px var(--yellow-glow)
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .cs-card {
+        flex: 0 0 180px;
+        height: 120px
+    }
+    .cs-card--d0 { transform: scale(1.1) }
+    .cs-card--d1 { transform: scaleX(.84) }
+    .cs-card--d2 { transform: scaleX(.68) }
+}
+
+@media (max-width: 480px) {
+    .cs-card {
+        flex: 0 0 140px;
+        height: 95px;
+        border-radius: 16px
+    }
+}
 .not-found {
     position: relative;
     isolation: isolate;
@@ -4865,7 +5013,155 @@ a.footer__contact-item:hover {
         font-size: .82rem
     }
 
-    .not-found {
+    
+/* ════════════════════════════════════════════
+   CLIENT LOGO SPOTLIGHT CAROUSEL
+   ════════════════════════════════════════════ */
+.cs-carousel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    margin-top: 68px
+}
+
+.cs-carousel__viewport {
+    width: 100%;
+    overflow: hidden;
+    padding: 28px 0
+}
+
+.cs-carousel__track {
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 50%;
+    gap: 20px;
+    width: max-content;
+    transition: transform .55s cubic-bezier(.35,0,.15,1);
+    will-change: transform
+}
+
+/* ── Individual card ── */
+.cs-card {
+    flex: 0 0 240px;
+    height: 155px;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    cursor: pointer;
+    transition:
+        transform .5s cubic-bezier(.35,0,.15,1),
+        filter .5s ease,
+        box-shadow .5s ease,
+        border-color .5s ease;
+    border: 2px solid transparent;
+    background: #fff
+}
+
+.cs-card img {
+    display: block;
+    width: 86%;
+    height: 80%;
+    object-fit: contain;
+    object-position: center
+}
+
+/* Center / active */
+.cs-card--d0 {
+    transform: scale(1.16);
+    filter: brightness(1);
+    border-color: var(--yellow);
+    box-shadow: 0 0 32px var(--yellow-glow), 0 18px 44px rgba(0,0,0,.35)
+}
+
+/* Adjacent cards */
+.cs-card--d1 {
+    transform: scaleX(.88);
+    filter: brightness(.55);
+    border-color: transparent;
+    box-shadow: none
+}
+
+/* Far cards */
+.cs-card--d2 {
+    transform: scaleX(.74);
+    filter: brightness(.35);
+    border-color: transparent;
+    box-shadow: none
+}
+
+/* ── Client name label ── */
+.cs-carousel__label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--white);
+    font-family: var(--font-accent);
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    animation: csLabelIn .35s ease both
+}
+
+@keyframes csLabelIn {
+    from { opacity: 0; transform: translateY(6px) }
+    to   { opacity: 1; transform: translateY(0) }
+}
+
+.cs-carousel__label-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--yellow);
+    box-shadow: 0 0 10px var(--yellow-glow);
+    flex-shrink: 0
+}
+
+/* ── Dot navigation ── */
+.cs-carousel__dots {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.cs-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: var(--gray-text);
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: background .3s ease, width .3s ease, box-shadow .3s ease
+}
+
+.cs-dot--active {
+    width: 28px;
+    background: var(--yellow);
+    box-shadow: 0 0 10px var(--yellow-glow)
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .cs-card {
+        flex: 0 0 180px;
+        height: 120px
+    }
+    .cs-card--d0 { transform: scale(1.1) }
+    .cs-card--d1 { transform: scaleX(.84) }
+    .cs-card--d2 { transform: scaleX(.68) }
+}
+
+@media (max-width: 480px) {
+    .cs-card {
+        flex: 0 0 140px;
+        height: 95px;
+        border-radius: 16px
+    }
+}
+.not-found {
         min-height: calc(100svh - 64px);
         padding: 128px 20px 64px
     }
