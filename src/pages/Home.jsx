@@ -633,7 +633,11 @@ export default function Home() {
                 </path>
               </svg>
               <p>
-                {"Founded by Vaidik Patel in December 2025, with Maitik Patel joining as Co-Founder, UniFlow is built on a shared vision of helping businesses grow through innovation, creativity, and smart digital solutions."}
+                {"Founded by "}
+                <strong>Vaidik Patel</strong>
+                {" in December 2025, with "}
+                <strong>Maitik Patel</strong>
+                {" joining as Co-Founder, UniFlow is built on a shared vision of helping businesses grow through innovation, creativity, and smart digital solutions."}
               </p>
             </blockquote>
             <div className="about__actions">
