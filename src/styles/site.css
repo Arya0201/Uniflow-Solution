@@ -5318,7 +5318,7 @@ a.footer__contact-item:hover {
 }
 
 .services--home-preview .reels-grid {
-    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-columns: repeat(4,minmax(0,1fr));
     gap: 16px
 }
 
@@ -5965,7 +5965,9 @@ a.footer__contact-item:hover {
 .about__logo-badge {
     position: absolute;
     bottom: 24px;
-    left: -24px;
+    right: 16px;
+    max-width: calc(100% - 32px);
+    box-sizing: border-box;
     background: var(--gray-dark);
     border: 1px solid var(--gray-border);
     border-radius: var(--radius-md);

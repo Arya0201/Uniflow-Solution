@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import uniflowLogo from '../assets/logo.svg'
+import AdditionalServiceCards from '../components/AdditionalServiceCards.jsx'
 
 export default function Services() {
   return (
@@ -21,7 +22,7 @@ export default function Services() {
                 {"STRATEGY THAT MOVES BRANDS FORWARD"}
               </h2>
               <p className="section-sub">
-                {"We bring social content, creator partnerships, and paid campaigns under one clear direction—so every channel supports the same brand story."}
+                {"From social media and brand design to websites, software, video, and performance marketing, we bring the right digital work together."}
               </p>
             </div>
             <div className="services__brand-visual" aria-hidden="true">
@@ -183,34 +184,30 @@ export default function Services() {
               </div>
               <div className="service-card__icon" aria-hidden="true">
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2">
-                  </path>
-                  <circle cx="9" cy="7" r="4">
-                  </circle>
-                  <path d="M23 21v-2a4 4 0 00-3-3.87">
-                  </path>
-                  <path d="M16 3.13a4 4 0 010 7.75">
+                  <rect x="3" y="4" width="18" height="13" rx="2">
+                  </rect>
+                  <path d="M8 21h8M12 17v4">
                   </path>
                 </svg>
               </div>
               <h3 className="service-card__title">
-                {"Creator Partnerships"}
+                {"Website Design & Development"}
               </h3>
               <p className="service-card__desc">
-                {"Find creators who fit your audience, shape a useful collaboration, and coordinate the work from brief to campaign wrap-up."}
+                {"Design and build responsive websites that make your brand clear, guide visitors, and turn interest into action."}
               </p>
               <div className="service-card__tags">
                 <span className="service-card__tag">
-                  {"Influencers"}
+                  {"Website Design"}
                 </span>
                 <span className="service-card__tag">
-                  {"Bloggers"}
+                  {"UI/UX"}
                 </span>
                 <span className="service-card__tag">
-                  {"Brand Awareness"}
+                  {"Responsive"}
                 </span>
                 <span className="service-card__tag">
-                  {"Collaborations"}
+                  {"SEO-ready"}
                 </span>
               </div>
               <Link to="/contact" className="btn-outline service-card__cta">
@@ -225,34 +222,28 @@ export default function Services() {
               </div>
               <div className="service-card__icon" aria-hidden="true">
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="12" cy="12" r="10">
-                  </circle>
-                  <path d="M12 8v4l3 3">
-                  </path>
-                  <path d="M3.05 11a9 9 0 0 1 17.9 0">
-                  </path>
-                  <path d="M3.05 13a9 9 0 0 0 17.9 0">
+                  <path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-7-2 6">
                   </path>
                 </svg>
               </div>
               <h3 className="service-card__title">
-                {"Paid Social Campaigns"}
+                {"Custom Software Development"}
               </h3>
               <p className="service-card__desc">
-                {"Test creative and audiences across Meta platforms, then adjust budgets and delivery against the goals that matter to your business."}
+                {"Build tailored software that streamlines your workflows, connects your tools, and supports the way your business operates."}
               </p>
               <div className="service-card__tags">
                 <span className="service-card__tag">
-                  {"Facebook Ads"}
+                  {"Web Apps"}
                 </span>
                 <span className="service-card__tag">
-                  {"Instagram Ads"}
+                  {"Automation"}
                 </span>
                 <span className="service-card__tag">
-                  {"Leads"}
+                  {"Integrations"}
                 </span>
                 <span className="service-card__tag">
-                  {"ROI"}
+                  {"Scalable"}
                 </span>
               </div>
               <Link to="/contact" className="btn-outline service-card__cta">
@@ -267,30 +258,30 @@ export default function Services() {
               </div>
               <div className="service-card__icon" aria-hidden="true">
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17">
-                  </polyline>
-                  <polyline points="16 7 22 7 22 13">
-                  </polyline>
+                  <path d="m12 19 7-7 3 3-7 7-4 1 1-4Z">
+                  </path>
+                  <path d="m18 13 3 3M2 22l6-6">
+                  </path>
                 </svg>
               </div>
               <h3 className="service-card__title">
-                {"Growth Planning"}
+                {"Graphic Design & Branding"}
               </h3>
               <p className="service-card__desc">
-                {"Bring content, partnerships, and advertising into a practical roadmap with clear priorities and regular progress reviews."}
+                {"Create a distinctive visual identity and cohesive brand assets that help your business stand out everywhere it shows up."}
               </p>
               <div className="service-card__tags">
                 <span className="service-card__tag">
-                  {"Sales Growth"}
+                  {"Logo Design"}
                 </span>
                 <span className="service-card__tag">
-                  {"Lead Generation"}
+                  {"Brand Identity"}
                 </span>
                 <span className="service-card__tag">
-                  {"Strategy"}
+                  {"Print & Digital"}
                 </span>
                 <span className="service-card__tag">
-                  {"Business Growth"}
+                  {"Creative"}
                 </span>
               </div>
               <Link to="/contact" className="btn-outline service-card__cta">
@@ -300,10 +291,11 @@ export default function Services() {
                 </svg>
               </Link>
             </article>
+            <AdditionalServiceCards />
           </div>
           <div className="services__closing" aria-labelledby="services-closing-title">
             <h3 id="services-closing-title">One connected strategy, built around your goals.</h3>
-            <p>Bring content, creators, campaigns, and planning together to move your brand forward.</p>
+            <p>Bring social, design, digital products, video, and performance marketing together to move your brand forward.</p>
           </div>
         </div>
       </section>

@@ -30,7 +30,7 @@ export default function About() {
                 {"Good digital work begins with listening: to your audience, your team, and the goals behind the brief."}
               </p>
               <p className="about__text">
-                {"We bring design, content, creator partnerships, and paid media into one considered plan, then refine it as we learn what resonates."}
+                {"We bring social content, web and software development, brand design, video, and paid media into one considered plan, then refine it as we learn what resonates."}
               </p>
               <blockquote className="about__founding-quote">
                 <svg className="about__quote-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -40,19 +40,7 @@ export default function About() {
                   </path>
                 </svg>
                 <p>
-                  {"Founded by "}
-                  <strong>
-                    {"Vaidik Patel"}
-                  </strong>
-                  {" & "}
-                  <strong>
-                    {"Maitik Patel"}
-                  </strong>
-                  {" in "}
-                  <strong>
-                    {"2026"}
-                  </strong>
-                  {", Uniflow Digital brings creative thinking and practical digital strategy together for growing brands."}
+                  {"Founded by Vaidik Patel in December 2025, with Maitik Patel joining as Co-Founder, UniFlow is built on a shared vision of helping businesses grow through innovation, creativity, and smart digital solutions."}
                 </p>
               </blockquote>
               <div className="about__actions">
