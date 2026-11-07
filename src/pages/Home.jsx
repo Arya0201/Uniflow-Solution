@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import BrandLogo from '../components/BrandLogo.jsx'
 import ContactForm from '../components/ContactForm.jsx'
@@ -85,6 +85,68 @@ export default function Home() {
     }
   }, [])
 
+  // ── Circular Carousel ──
+  const n = featuredClients.length
+  const CLONES = 2
+  const loopCards = [
+    ...featuredClients.slice(n - CLONES),
+    ...featuredClients,
+    ...featuredClients.slice(0, CLONES),
+  ]
+  const [loopIdx, setLoopIdx] = useState(CLONES + 2)   // start on Kids India
+  const [animated, setAnimated] = useState(true)
+  const timerRef = useRef(null)
+
+  const activeIdx = ((loopIdx - CLONES) % n + n) % n
+
+  const startTimer = () => {
+    timerRef.current = setInterval(() => {
+      setAnimated(true)
+      setLoopIdx(prev => prev + 1)
+    }, 2800)
+  }
+
+  useEffect(() => {
+    startTimer()
+    return () => clearInterval(timerRef.current)
+  }, [])
+
+  // After slide transition ends, snap to real position (no animation)
+  useEffect(() => {
+    if (loopIdx > CLONES + n - 1) {
+      const t = setTimeout(() => {
+        setAnimated(false)
+        setLoopIdx(prev => prev - n)
+      }, 560)
+      return () => clearTimeout(t)
+    }
+    if (loopIdx < CLONES) {
+      const t = setTimeout(() => {
+        setAnimated(false)
+        setLoopIdx(prev => prev + n)
+      }, 560)
+      return () => clearTimeout(t)
+    }
+  }, [loopIdx])
+
+  // Re-enable animation after snap
+  useEffect(() => {
+    if (!animated) {
+      const t = setTimeout(() => setAnimated(true), 30)
+      return () => clearTimeout(t)
+    }
+  }, [animated])
+
+  const goTo = (realIdx) => {
+    clearInterval(timerRef.current)
+    setAnimated(true)
+    setLoopIdx(CLONES + realIdx)
+    startTimer()
+  }
+
+  const CARD_W = 240
+  const CARD_GAP = 20
+  const trackOffset = `translateX(-${loopIdx * (CARD_W + CARD_GAP) + CARD_W / 2}px)`
   return (
     <>
     <section className="hero" id="home" aria-label="Hero section">
@@ -180,18 +242,53 @@ export default function Home() {
         <p className="client-showcase__intro">
           We're proud to work with brands, organizations, and teams who trust us to grow their digital presence.
         </p>
-        {/* Infinite auto-scrolling logo marquee */}
-        <div className="client-showcase__marquee-wrap" aria-label="Featured clients">
-          <div className="client-showcase__marquee-track">
-            {featuredClients.map((client) => (
-              <div className="client-showcase__card" key={`a-${client.name}`} role="listitem">
-                <img src={client.logo} alt={client.name} loading="lazy" style={client.imgStyle || {}} />
-              </div>
-            ))}
-            {featuredClients.map((client) => (
-              <div className="client-showcase__card" key={`b-${client.name}`} role="listitem" aria-hidden="true">
-                <img src={client.logo} alt={client.name} loading="lazy" style={client.imgStyle || {}} />
-              </div>
+        {/* ── Circular Spotlight Carousel ── */}
+        <div className="cs-carousel">
+          <div className="cs-carousel__viewport">
+            <div
+              className="cs-carousel__track"
+              style={{
+                transform: trackOffset,
+                transition: animated ? 'transform .55s cubic-bezier(.35,0,.15,1)' : 'none'
+              }}
+            >
+              {loopCards.map((client, i) => {
+                const dist = Math.abs(i - loopIdx)
+                const distClass = Math.min(dist, 2)
+                const realIdx = ((i - CLONES) % n + n) % n
+                return (
+                  <div
+                    key={`lc-${i}`}
+                    className={`cs-card cs-card--d${distClass}`}
+                    onClick={() => goTo(realIdx)}
+                    role="button"
+                    tabIndex={0}
+                    aria-label={client.name}
+                  >
+                    <img
+                      src={client.logo}
+                      alt={client.name}
+                      loading="lazy"
+                      style={client.imgStyle || {}}
+                    />
+                  </div>
+                )
+              })}
+            </div>
+          </div>
+          <p className="cs-carousel__label" key={activeIdx}>
+            <span className="cs-carousel__label-dot" />
+            {featuredClients[activeIdx].name}
+          </p>
+          <div className="cs-carousel__dots" role="tablist">
+            {featuredClients.map((c, i) => (
+              <button
+                key={i}
+                className={`cs-dot${i === activeIdx ? ' cs-dot--active' : ''}`}
+                onClick={() => goTo(i)}
+                aria-label={c.name}
+                aria-selected={i === activeIdx}
+              />
             ))}
           </div>
         </div>
