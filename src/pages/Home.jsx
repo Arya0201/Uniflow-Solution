@@ -10,6 +10,21 @@ import video05 from '../assets/05.mp4'
 import video06 from '../assets/06.mp4'
 
 const demoReelVideos = [video01, video02, video03, video04, video05, video06]
+const featuredClients = [
+  { name: 'Balmukund Pride', logo: '/assets/client-logos/02.png' },
+  {
+    name: 'Apselon Technology',
+    logo: '/assets/client-logos/01.png',
+    imgStyle: { width: '82%', height: '82%', objectFit: 'contain', objectPosition: 'center' },
+  },
+  { name: 'Kids India', logo: '/assets/client-logos/03.png', featured: true },
+  { name: 'Shivam Mobility', logo: '/assets/client-logos/04.png' },
+  {
+    name: 'RC',
+    logo: '/assets/client-logos/05.png',
+    imgStyle: { width: '88%', height: '56%', objectFit: 'contain', objectPosition: 'center center' },
+  },
+]
 
 export default function Home() {
   useEffect(() => {
@@ -155,39 +170,31 @@ export default function Home() {
     </div>
     {/* ── End Strip ── */}
 
-    <section className="approach" id="approach" aria-labelledby="approach-title">
-      <div className="approach__inner">
-        <div className="approach__heading">
-          <div>
-            <p className="approach__eyebrow">A purposeful process</p>
-            <h2 className="approach__title" id="approach-title">
-              Good work starts with a clear idea<span>.</span>
-            </h2>
+    <section className="client-showcase" id="clients" aria-labelledby="client-showcase-title">
+      <div className="client-showcase__inner">
+        <p className="client-showcase__eyebrow"><span>Featured at</span></p>
+        <h2 className="client-showcase__title" id="client-showcase-title">
+          <span>Amazing businesses</span>
+          <span>choose <strong>Uniflow.</strong></span>
+        </h2>
+        <p className="client-showcase__intro">
+          We're proud to work with brands, organizations, and teams who trust us to grow their digital presence.
+        </p>
+        {/* Infinite auto-scrolling logo marquee */}
+        <div className="client-showcase__marquee-wrap" aria-label="Featured clients">
+          <div className="client-showcase__marquee-track">
+            {featuredClients.map((client) => (
+              <div className="client-showcase__card" key={`a-${client.name}`} role="listitem">
+                <img src={client.logo} alt={client.name} loading="lazy" style={client.imgStyle || {}} />
+              </div>
+            ))}
+            {featuredClients.map((client) => (
+              <div className="client-showcase__card" key={`b-${client.name}`} role="listitem" aria-hidden="true">
+                <img src={client.logo} alt={client.name} loading="lazy" style={client.imgStyle || {}} />
+              </div>
+            ))}
           </div>
-          <p className="approach__intro">
-            We pair thoughtful planning with hands-on creative work, keeping each decision connected to your brand and the people you want to reach.
-          </p>
         </div>
-        <div className="approach__steps">
-          <article className="approach__step">
-            <span className="approach__number">01</span>
-            <h3>Listen first</h3>
-            <p>We learn your goals, audience, and point of difference before choosing a direction.</p>
-          </article>
-          <article className="approach__step">
-            <span className="approach__number">02</span>
-            <h3>Shape the story</h3>
-            <p>We turn the brief into a creative route, a content plan, and clear campaign priorities.</p>
-          </article>
-          <article className="approach__step">
-            <span className="approach__number">03</span>
-            <h3>Learn and refine</h3>
-            <p>We review what resonates, share what we learn, and improve the work together.</p>
-          </article>
-        </div>
-        <Link className="btn-outline approach__cta" to="/contact">
-          Start a conversation
-        </Link>
       </div>
     </section>
     <section className="services services--home-preview" id="services" aria-label="Our services">
