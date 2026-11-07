@@ -4484,118 +4484,203 @@ a.footer__contact-item:hover {
     }
 }
 
-.approach {
+.client-showcase {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    padding: 72px 24px 80px;
+    padding: 88px 24px 72px;
     background: linear-gradient(180deg,var(--black-mid),var(--black));
     border-top: 1px solid rgba(140,198,63,.12)
 }
 
-.approach::before {
+.client-showcase::before {
     content: "";
     position: absolute;
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    opacity: .28;
+    opacity: .22;
     background-image: linear-gradient(rgba(140,198,63,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(140,198,63,.08) 1px,transparent 1px);
     background-size: 72px 72px;
-    mask-image: linear-gradient(90deg,transparent 0%,#000 18%,#000 82%,transparent 100%);
-    animation: approachGridDrift 36s linear infinite
+    mask-image: radial-gradient(ellipse at center,#000 0%,transparent 78%);
+    animation: clientShowcaseGridDrift 36s linear infinite
 }
 
-.approach__inner {
-    max-width: var(--max-width);
+.client-showcase__inner {
+    max-width: 1360px;
     margin: 0 auto;
     position: relative;
     z-index: 1
 }
 
-.approach__heading {
-    display: grid;
-    grid-template-columns: 1fr .8fr;
-    align-items: end;
-    gap: 48px;
-    margin-bottom: 44px
-}
-
-.approach__eyebrow {
-    margin-bottom: 14px;
-    color: var(--yellow);
+.client-showcase__eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 0 0 22px;
+    color: var(--gray-light);
     font-family: var(--font-accent);
-    font-size: .75rem;
+    font-size: .78rem;
     font-weight: 700;
-    letter-spacing: .12em;
+    letter-spacing: .24em;
+    line-height: 1.4;
+    text-align: center;
     text-transform: uppercase
 }
 
-.approach__title {
-    max-width: 660px;
-    color: var(--white);
-    font-family: var(--font-heading);
-    font-size: 3rem;
-    line-height: 1.12
+.client-showcase__eyebrow::before,
+.client-showcase__eyebrow::after {
+    width: 54px;
+    height: 1px;
+    background: linear-gradient(90deg,transparent,var(--gray-text));
+    content: ""
 }
 
-.approach__title span {
+.client-showcase__eyebrow::after {
+    transform: rotate(180deg)
+}
+
+.client-showcase__title {
+    display: grid;
+    gap: 2px;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 4.25rem;
+    font-weight: 900;
+    line-height: .98;
+    text-align: center;
+    text-transform: uppercase
+}
+
+.client-showcase__title strong {
     color: var(--yellow)
 }
 
-.approach__intro {
-    max-width: 480px;
+.client-showcase__intro {
+    max-width: 780px;
+    margin: 22px auto 0;
     color: var(--gray-light);
-    font-size: 1rem;
-    line-height: 1.8
+    font-size: 1.1rem;
+    line-height: 1.7;
+    text-align: center
 }
 
-.approach__steps {
+.client-showcase__logos {
     display: grid;
-    grid-template-columns: repeat(3,minmax(0,1fr));
-    border-top: 1px solid var(--gray-border)
+    grid-template-columns: repeat(5,minmax(0,1fr));
+    align-items: center;
+    gap: 18px;
+    margin: 68px 0 0
 }
 
-.approach__step {
-    min-height: 220px;
-    padding: 24px 28px 0 0
+/* ── Client Logo Marquee Slideshow ── */
+.client-showcase__marquee-wrap {
+    overflow: hidden;
+    width: 100%;
+    margin: 68px 0 0;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%)
 }
 
-.approach__step + .approach__step {
-    padding-left: 28px;
-    border-left: 1px solid var(--gray-border)
+.client-showcase__marquee-track {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: max-content;
+    animation: clientLogoScroll 22s linear infinite
 }
 
-.approach__number {
+.client-showcase__marquee-track:hover {
+    animation-play-state: paused
+}
+
+@keyframes clientLogoScroll {
+    0%   { transform: translateX(0) }
+    100% { transform: translateX(-50%) }
+}
+
+/* Cards inside marquee — fixed width so scroll is consistent */
+.client-showcase__marquee-track .client-showcase__card {
+    flex: 0 0 220px;
+    width: 220px
+}
+
+.client-showcase__card {
     display: grid;
-    width: 40px;
-    aspect-ratio: 1;
+    height: 144px;
+    min-width: 0;
     place-items: center;
-    border: 1px solid rgba(140,198,63,.55);
-    border-radius: 50%;
-    color: var(--yellow);
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(0,0,0,.24);
+    scroll-snap-align: center;
+    transition: transform .24s ease,border-color .24s ease,box-shadow .24s ease
+}
+
+.client-showcase__card:hover {
+    transform: translateY(-4px)
+}
+
+.client-showcase__card img {
+    display: block;
+    width: 90%;
+    height: 86%;
+    object-fit: contain;
+    object-position: center
+}
+
+/* 2nd card (Apselon Technology) - show full logo including text */
+.client-showcase__card:nth-child(2) img {
+    width: 92%;
+    height: 90%;
+    object-fit: contain;
+    object-position: center
+}
+
+/* Last card (Rudra Classes) - center the logo vertically */
+.client-showcase__card:last-child img {
+    width: 88%;
+    height: 56%;
+    object-fit: contain;
+    object-position: center center
+}
+
+.client-showcase__card--featured {
+    height: 160px;
+    border: 2px solid var(--yellow);
+    box-shadow: 0 0 30px var(--yellow-glow),0 16px 36px rgba(0,0,0,.3);
+    transform: translateY(-4px)
+}
+
+.client-showcase__card--featured:hover {
+    transform: translateY(-8px)
+}
+
+.client-showcase__more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 30px;
+    color: var(--white);
     font-family: var(--font-accent);
-    font-size: .8rem;
+    font-size: .9rem;
     font-weight: 700
 }
 
-.approach__step h3 {
-    margin: 20px 0 8px;
-    color: var(--white);
-    font-family: var(--font-accent);
-    font-size: 1.25rem;
-    line-height: 1.3
+.client-showcase__dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--gray-text)
 }
 
-.approach__step p {
-    max-width: 340px;
-    color: var(--gray-text);
-    font-size: .92rem;
-    line-height: 1.75
-}
-
-.approach__cta {
-    margin-top: 28px
+.client-showcase__dot--active {
+    margin-right: 5px;
+    background: var(--yellow)
 }
 
 .not-found {
@@ -4674,7 +4759,7 @@ a.footer__contact-item:hover {
     margin-top: 30px
 }
 
-@keyframes approachGridDrift {
+@keyframes clientShowcaseGridDrift {
     from {
         background-position: 0 0,0 0
     }
@@ -4690,44 +4775,94 @@ a.footer__contact-item:hover {
         will-change: auto
     }
 
-    .approach::before,.not-found::before {
+    .client-showcase::before,.not-found::before {
         animation: none
     }
 }
 
 @media(max-width: 900px) {
-    .approach__heading {
-        grid-template-columns: 1fr;
-        gap: 16px
+    .client-showcase__title {
+        font-size: 3.4rem
     }
 
-    .approach__title {
-        font-size: 2.5rem
+    .client-showcase__logos {
+        gap: 12px
+    }
+
+    .client-showcase__card {
+        height: 124px;
+        border-radius: 18px
+    }
+
+    .client-showcase__card--featured {
+        height: 138px
     }
 }
 
 @media(max-width: 600px) {
-    .approach {
-        padding: 56px 20px 64px
+    .client-showcase {
+        padding: 64px 0 54px
     }
 
-    .approach__steps {
-        grid-template-columns: 1fr
+    .client-showcase__inner {
+        padding: 0 20px
     }
 
-    .approach__step {
-        min-height: 0;
-        padding: 24px 0
+    .client-showcase__eyebrow {
+        gap: 12px;
+        font-size: .7rem
     }
 
-    .approach__step + .approach__step {
-        padding: 24px 0;
-        border-left: 0;
-        border-top: 1px solid var(--gray-border)
+    .client-showcase__eyebrow::before,
+    .client-showcase__eyebrow::after {
+        width: 34px
     }
 
-    .approach__title {
-        font-size: 2rem
+    .client-showcase__title {
+        font-size: 2.25rem;
+        line-height: 1.05
+    }
+
+    .client-showcase__intro {
+        margin-top: 16px;
+        font-size: .95rem;
+        line-height: 1.6
+    }
+
+    .client-showcase__logos {
+        grid-auto-columns: minmax(0,82%);
+        grid-auto-flow: column;
+        grid-template-columns: none;
+        gap: 14px;
+        overflow-x: auto;
+        margin: 38px -20px 0;
+        padding: 8px 20px 16px;
+        scroll-padding-inline: 20px;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch
+    }
+
+    .client-showcase__logos::-webkit-scrollbar {
+        display: none
+    }
+
+    .client-showcase__card {
+        height: 140px
+    }
+
+    .client-showcase__card--featured {
+        height: 150px;
+        transform: none
+    }
+
+    .client-showcase__card--featured:hover {
+        transform: none
+    }
+
+    .client-showcase__more {
+        margin-top: 18px;
+        font-size: .82rem
     }
 
     .not-found {
