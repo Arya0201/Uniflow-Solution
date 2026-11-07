@@ -1,24 +1,31 @@
+import uniflowLogo from '../assets/logo.svg'
+
 export default function Services() {
   return (
     <>
     <div className="services-page-wrapper" style={{"paddingTop":"80px"}}>
       <section className="services" id="services" aria-label="Our services">
         <div className="container">
-          <div className="services__header services__header--visible">
-            <div className="section-label">
-              {"OUR SERVICES"}
+          <div className="services__hero">
+            <div className="services__header services__header--visible">
+              <div className="section-label">
+                {"OUR SERVICES"}
+              </div>
+              <h2 className="section-title">
+                {"CREATIVE THAT "}
+                <span>
+                  {"CONNECTS"}
+                </span>
+                <br />
+                {"STRATEGY THAT MOVES BRANDS FORWARD"}
+              </h2>
+              <p className="section-sub">
+                {"We bring social content, creator partnerships, and paid campaigns under one clear direction—so every channel supports the same brand story."}
+              </p>
             </div>
-            <h2 className="section-title">
-              {"CREATIVE THAT "}
-              <span>
-                {"CONNECTS"}
-              </span>
-              <br />
-              {"STRATEGY THAT MOVES BRANDS FORWARD"}
-            </h2>
-            <p className="section-sub">
-              {"We bring social content, creator partnerships, and paid campaigns under one clear direction—so every channel supports the same brand story."}
-            </p>
+            <div className="services__brand-visual" aria-hidden="true">
+              <img src={uniflowLogo} alt="" />
+            </div>
           </div>
           <div className="reels-section">
             <div className="reels-section__info">

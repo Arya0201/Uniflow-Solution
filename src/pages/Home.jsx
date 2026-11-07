@@ -2,6 +2,7 @@ import { useEffect, useState, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import BrandLogo from '../components/BrandLogo.jsx'
 import ContactForm from '../components/ContactForm.jsx'
+import uniflowLogo from '../assets/logo.svg'
 import video01 from '../assets/01.mp4'
 import video02 from '../assets/02.mp4'
 import video03 from '../assets/03.mp4'
@@ -234,7 +235,7 @@ export default function Home() {
 
     <section className="client-showcase" id="clients" aria-labelledby="client-showcase-title">
       <div className="client-showcase__inner">
-        <p className="client-showcase__eyebrow"><span>Featured at</span></p>
+        <p className="client-showcase__eyebrow"><span>Trusted By</span></p>
         <h2 className="client-showcase__title" id="client-showcase-title">
           <span>Amazing businesses</span>
           <span>choose <strong>Uniflow.</strong></span>
@@ -296,21 +297,26 @@ export default function Home() {
     </section>
     <section className="services services--home-preview" id="services" aria-label="Our services">
       <div className="container">
-        <div className="services__header services__header--visible">
-          <div className="section-label">
-            {"OUR SERVICES"}
+        <div className="services__hero">
+          <div className="services__header services__header--visible">
+            <div className="section-label">
+              {"OUR SERVICES"}
+            </div>
+            <h2 className="section-title">
+              {"CREATIVE THAT "}
+              <span>
+                {"CONNECTS"}
+              </span>
+              <br />
+              {"STRATEGY THAT MOVES BRANDS FORWARD"}
+            </h2>
+            <p className="section-sub">
+              {"We bring social content, creator partnerships, and paid campaigns under one clear direction—so every channel supports the same brand story."}
+            </p>
           </div>
-          <h2 className="section-title">
-            {"CREATIVE THAT "}
-            <span>
-              {"CONNECTS"}
-            </span>
-            <br />
-            {"STRATEGY THAT MOVES BRANDS FORWARD"}
-          </h2>
-          <p className="section-sub">
-            {"We bring social content, creator partnerships, and paid campaigns under one clear direction—so every channel supports the same brand story."}
-          </p>
+          <div className="services__brand-visual" aria-hidden="true">
+            <img src={uniflowLogo} alt="" />
+          </div>
         </div>
         <div className="reels-section">
           <div className="reels-section__info">

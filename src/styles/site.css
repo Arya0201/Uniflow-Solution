@@ -5187,8 +5187,129 @@ a.footer__contact-item:hover {
     transition: opacity .7s ease,transform .7s ease
 }
 
+.services__hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+    align-items: center;
+    gap: clamp(28px, 4vw, 64px);
+    margin-bottom: 64px
+}
+
+.services__hero .services__header {
+    max-width: 720px;
+    margin-bottom: 0
+}
+
+.services__brand-visual {
+    position: relative;
+    display: grid;
+    min-height: 360px;
+    place-items: center;
+    isolation: isolate
+}
+
+.services__brand-visual::before,
+.services__brand-visual::after {
+    position: absolute;
+    z-index: -1;
+    width: 118%;
+    height: 70%;
+    border: 1px solid rgba(140, 198, 63, .42);
+    border-radius: 50%;
+    content: "";
+    transform: rotate(-32deg)
+}
+
+.services__brand-visual::before {
+    box-shadow: 0 0 22px rgba(140, 198, 63, .16), inset 0 0 22px rgba(140, 198, 63, .08);
+    animation: servicesArcOrbit 30s linear infinite
+}
+
+.services__brand-visual::after {
+    width: 130%;
+    height: 52%;
+    border-color: rgba(140, 198, 63, .22);
+    transform: rotate(-32deg) translateY(18px);
+    animation: servicesArcOrbitReverse 38s linear infinite
+}
+
+.services__brand-visual img {
+    display: block;
+    width: min(100%, 440px);
+    height: auto;
+    filter: drop-shadow(0 0 22px rgba(140, 198, 63, .16));
+    animation: servicesLogoFloat 5.5s ease-in-out infinite
+}
+
+@keyframes servicesLogoFloat {
+    0%, 100% { transform: translateY(0) scale(1) }
+    50% { transform: translateY(-10px) scale(1.025) }
+}
+
+@keyframes servicesArcOrbit {
+    from { transform: rotate(-32deg) }
+    to { transform: rotate(328deg) }
+}
+
+@keyframes servicesArcOrbitReverse {
+    from { transform: rotate(-32deg) translateY(18px) }
+    to { transform: rotate(-392deg) translateY(18px) }
+}
+
+@media (max-width: 900px) {
+    .services__hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px
+    }
+
+    .services__brand-visual {
+        min-height: min(60vw, 360px);
+        margin-top: -20px
+    }
+
+    .services__brand-visual img {
+        width: min(72%, 440px)
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .services__brand-visual::before,
+    .services__brand-visual::after,
+    .services__brand-visual img {
+        animation: none
+    }
+}
+
+@media (max-width: 900px) {
+    .services__hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px
+    }
+
+    .services__brand-visual {
+        min-height: min(60vw, 360px);
+        margin-top: -20px
+    }
+
+    .services__brand-visual img {
+        width: min(72%, 440px)
+    }
+}
+
+    @media (prefers-reduced-motion: reduce) {
+        .services__brand-visual::before,
+        .services__brand-visual::after,
+        .services__brand-visual img {
+            animation: none
+        }
+    }
+
 .services--home-preview .services__header {
     margin-bottom: 36px
+}
+
+.services--home-preview .services__hero .services__header {
+    margin-bottom: 0
 }
 
 .services--home-preview .reels-section {
