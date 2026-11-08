@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import SiteNavigation from './SiteNavigation.jsx'
 import SiteFooter from './SiteFooter.jsx'
 import BrandLogo from './BrandLogo.jsx'
+import DiwaliFireworks from './DiwaliFireworks.jsx'
 
 export default function SiteLayout() {
   const location = useLocation()
@@ -15,8 +16,17 @@ export default function SiteLayout() {
   })
   const [loadingProgress, setLoadingProgress] = useState(0)
   const [isLoaderLeaving, setIsLoaderLeaving] = useState(false)
+  const [showDiwaliFireworks, setShowDiwaliFireworks] = useState(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false
+    try {
+      return window.sessionStorage.getItem('uniflow-intro-seen') !== 'true'
+    } catch {
+      return true
+    }
+  })
   const cursorRef = useRef(null)
   const progressRef = useRef(null)
+  const finishDiwaliFireworks = useCallback(() => setShowDiwaliFireworks(false), [])
 
   useEffect(() => {
     if (!isLoading) return undefined
@@ -187,6 +197,9 @@ export default function SiteLayout() {
             <p className="initial-loader__percentage">{String(loadingProgress).padStart(3, '0')}%</p>
           </div>
         </div>
+      )}
+      {!isLoading && showDiwaliFireworks && (
+        <DiwaliFireworks onComplete={finishDiwaliFireworks} />
       )}
       <div className="scroll-progress" ref={progressRef} aria-hidden="true" />
       <div className="cursor-follower" ref={cursorRef} aria-hidden="true" />
