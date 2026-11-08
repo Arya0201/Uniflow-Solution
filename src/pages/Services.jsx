@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom'
 import uniflowLogo from '../assets/logo.svg'
 import AdditionalServiceCards from '../components/AdditionalServiceCards.jsx'
 
+const demoReelNumbers = Array.from({ length: 8 }, (_, index) => index + 1)
+
 export default function Services() {
   return (
     <>
@@ -42,95 +44,23 @@ export default function Services() {
               </p>
             </div>
             <div className="reels-grid">
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/01.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Studio sample clip"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/02.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/03.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/04.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/05.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/06.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/07.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              <div className="reel-card ">
-                <div className="reel-card__media">
-                  <video src="/assets/demo/08.mp4"  className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
-                  </video>
-                </div>
-                <div className="reel-card__footer-views">
-                  <span className="reel-card__tagline">
-                    {"Demo footage • Placeholder reel"}
-                  </span>
-                </div>
-              </div>
-              
+              {demoReelNumbers.map((reelNumber) => {
+                const reelFilename = String(reelNumber).padStart(2, '0')
+
+                return (
+                  <div className="reel-card" key={reelFilename}>
+                    <div className="reel-card__media">
+                      <video src={`/assets/demo/${reelFilename}.mp4`} className="reel-card__video-player" autoPlay controls controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback playsInline loop muted preload="metadata">
+                      </video>
+                    </div>
+                    <div className="reel-card__footer-views">
+                      <span className="reel-card__tagline">
+                        {reelNumber === 1 ? 'Studio sample clip' : 'Demo footage • Placeholder reel'}
+                      </span>
+                    </div>
+                  </div>
+                )
+              })}
             </div>
           </div>
           <div className="services__intro" aria-labelledby="services-intro-title">
