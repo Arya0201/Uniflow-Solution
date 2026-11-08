@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef } from 'react'
+import { useEffect, useLayoutEffect, useState, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import BrandLogo from '../components/BrandLogo.jsx'
 import ContactForm from '../components/ContactForm.jsx'
@@ -101,8 +101,31 @@ export default function Home() {
   const [loopIdx, setLoopIdx] = useState(CLONES + 2)   // start on Kids India
   const [animated, setAnimated] = useState(true)
   const timerRef = useRef(null)
+  const carouselTrackRef = useRef(null)
+  const [cardWidth, setCardWidth] = useState(240)
+  const [cardStep, setCardStep] = useState(260)
 
   const activeIdx = ((loopIdx - CLONES) % n + n) % n
+
+  useLayoutEffect(() => {
+    const track = carouselTrackRef.current
+    if (!track) return undefined
+
+    const measureCardStep = () => {
+      const card = track.querySelector('.cs-card')
+      if (!card) return
+
+      const gap = Number.parseFloat(window.getComputedStyle(track).columnGap) || 0
+      const width = card.offsetWidth
+      setCardWidth(width)
+      setCardStep(width + gap)
+    }
+
+    measureCardStep()
+    const observer = new ResizeObserver(measureCardStep)
+    observer.observe(track)
+    return () => observer.disconnect()
+  }, [])
 
   const startTimer = () => {
     timerRef.current = setInterval(() => {
@@ -149,9 +172,7 @@ export default function Home() {
     startTimer()
   }
 
-  const CARD_W = 240
-  const CARD_GAP = 20
-  const trackOffset = `translateX(-${loopIdx * (CARD_W + CARD_GAP) + CARD_W / 2}px)`
+  const trackOffset = `translateX(-${loopIdx * cardStep + cardWidth / 2}px)`
   return (
     <>
     <section className="hero" id="home" aria-label="Hero section">
@@ -252,6 +273,7 @@ export default function Home() {
           <div className="cs-carousel__viewport">
             <div
               className="cs-carousel__track"
+              ref={carouselTrackRef}
               style={{
                 transform: trackOffset,
                 transition: animated ? 'transform .55s cubic-bezier(.35,0,.15,1)' : 'none'
