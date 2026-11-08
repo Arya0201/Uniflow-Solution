@@ -8237,6 +8237,14 @@ body .approach__step h3,
     transform: scale(1.04);
 }
 
+.about__founder-img--maitik {
+    transform: scale(1.4);
+}
+
+.about__founder-card:hover .about__founder-img--maitik {
+    transform: scale(1.46);
+}
+
 /* Subtle green glow at bottom of image */
 .about__founder-glow {
     position: absolute;

@@ -119,7 +119,7 @@ export default function About() {
                 <div className="about__founder-img-wrap">
                   <img
                     alt="Maitik Patel — Co-Founder & CEO"
-                    className="about__founder-img"
+                    className="about__founder-img about__founder-img--maitik"
                     loading="lazy"
                     src="/assets/maitik.png"
                   />
