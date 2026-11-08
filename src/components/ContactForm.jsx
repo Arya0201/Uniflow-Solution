@@ -1,10 +1,10 @@
 import { useState, useRef } from 'react'
 import emailjs from '@emailjs/browser'
 
-const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID
-const EMAILJS_ADMIN_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_ADMIN_TEMPLATE_ID
-const EMAILJS_AUTOREPLY_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_AUTOREPLY_TEMPLATE_ID
-const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+const EMAILJS_SERVICE_ID = import.meta.env.EMAILJS_SERVICE_ID
+const EMAILJS_ADMIN_TEMPLATE_ID = import.meta.env.EMAILJS_ADMIN_TEMPLATE_ID
+const EMAILJS_AUTOREPLY_TEMPLATE_ID = import.meta.env.EMAILJS_AUTOREPLY_TEMPLATE_ID
+const EMAILJS_PUBLIC_KEY = import.meta.env.EMAILJS_PUBLIC_KEY
 
 const INITIAL_FIELDS = {
   name: '',
