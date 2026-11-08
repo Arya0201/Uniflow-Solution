@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import uniflowLogo from '../assets/logo.svg'
 import AdditionalServiceCards from '../components/AdditionalServiceCards.jsx'
 
-const demoReelNumbers = Array.from({ length: 12 }, (_, index) => index + 1)
+const demoReelNumbers = Array.from({ length: 8 }, (_, index) => index + 1)
 
 export default function Services() {
   return (
