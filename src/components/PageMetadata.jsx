@@ -2,6 +2,8 @@ import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import uniflowLogo from '../assets/logo.svg'
 
+const SITE_URL = 'https://www.uniflowofficial.in'
+
 const pages = {
   '/': {
     title: 'Uniflow Digital | Creative Digital Agency in Gandhinagar',
@@ -47,9 +49,8 @@ export default function PageMetadata() {
       description: 'The page you are looking for could not be found. Visit Uniflow Digital to explore our creative and digital services.',
       noIndex: true,
     }
-    const origin = window.location.origin
-    const canonicalUrl = `${origin}${normalizedPath}`
-    const imageUrl = new URL(uniflowLogo, origin).href
+    const canonicalUrl = `${SITE_URL}${normalizedPath}`
+    const imageUrl = new URL(uniflowLogo, SITE_URL).href
 
     document.title = page.title
     setMeta('name', 'description', page.description)
@@ -73,7 +74,7 @@ export default function PageMetadata() {
     }
     canonical.href = canonicalUrl
 
-    const businessUrl = `${origin}/`
+    const businessUrl = `${SITE_URL}/`
     const structuredData = {
       '@context': 'https://schema.org',
       '@graph': [
