@@ -4,6 +4,7 @@ import SiteNavigation from './SiteNavigation.jsx'
 import SiteFooter from './SiteFooter.jsx'
 import BrandLogo from './BrandLogo.jsx'
 import DiwaliFireworks from './DiwaliFireworks.jsx'
+import PageMetadata from './PageMetadata.jsx'
 
 export default function SiteLayout() {
   const location = useLocation()
@@ -179,6 +180,7 @@ export default function SiteLayout() {
 
   return (
     <div className="app" id="app">
+      <PageMetadata />
       {isLoading && (
         <div className={`initial-loader${isLoaderLeaving ? ' initial-loader--leaving' : ''}`} role="status" aria-live="polite">
           <div className="initial-loader__content">
